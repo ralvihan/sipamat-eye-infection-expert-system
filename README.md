@@ -129,3 +129,4 @@ resources/js/
 ## 📄 License
 
 This project was built for academic purposes (Informatics Engineering coursework, Jakarta Global University) and is free to use for learning purposes.
+
